@@ -31,7 +31,7 @@ The system is built with **Streamlit** and provides an interactive user interfac
 
 ## 📂 Project Structure
 
-Multiple-Disease-Prediction-app/
+
 │
 ├── main.py # Streamlit application file
 │
